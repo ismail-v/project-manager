@@ -1,0 +1,131 @@
+{
+  "projects": [
+    {
+      "name": "Website Redesign",
+      "description": "Redesign the company website.",
+      "deadline": "2026-12-31T00:00:00",
+      "tasks": [
+        {
+          "title": "Design Mockups",
+          "description": "Create new mockups for the homepage.",
+          "due_date": "2026-07-15T00:00:00",
+          "priority": "High",
+          "status": "In Progress",
+          "tags": [
+            "design",
+            "UI"
+          ]
+        },
+        {
+          "title": "Develop Frontend",
+          "description": "Code the frontend based on the new mockups.",
+          "due_date": "2026-09-30T00:00:00",
+          "priority": "High",
+          "status": "To-Do",
+          "tags": [
+            "development",
+            "frontend"
+          ]
+        },
+        {
+          "title": "Develop Backend",
+          "description": "Update backend APIs for the new frontend.",
+          "due_date": null,
+          "priority": "Medium",
+          "status": "To-Do",
+          "tags": [
+            "development",
+            "backend"
+          ]
+        },
+        {
+          "title": "Deploy To Staging",
+          "description": "Deploy the new website to the staging server.",
+          "due_date": "2026-10-15T00:00:00",
+          "priority": "Medium",
+          "status": "To-Do",
+          "tags": [
+            "deployment"
+          ]
+        }
+      ],
+      "users": [
+        "Alice",
+        "Bob"
+      ]
+    },
+    {
+      "name": "Q3 Marketing Campaign",
+      "description": "Marketing campaign for the third quarter.",
+      "deadline": null,
+      "tasks": [
+        {
+          "title": "Plan Social Media",
+          "description": "Plan posts for social media channels.",
+          "due_date": "2026-08-01T00:00:00",
+          "priority": "Medium",
+          "status": "Done",
+          "tags": [
+            "marketing",
+            "social-media"
+          ]
+        },
+        {
+          "title": "Write Blog Posts",
+          "description": "Write 3 blog posts for the campaign.",
+          "due_date": "2026-08-31T00:00:00",
+          "priority": "Low",
+          "status": "In Progress",
+          "tags": [
+            "marketing",
+            "content"
+          ]
+        }
+      ],
+      "users": [
+        "Charlie",
+        "Alice"
+      ]
+    },
+    {
+      "name": "Office Renovation",
+      "description": "Renovate the main office space.",
+      "deadline": "2027-06-30T00:00:00",
+      "tasks": [],
+      "users": []
+    }
+  ],
+  "users": [
+    {
+      "username": "Alice",
+      "tasks": [
+        {
+          "project": "Website Redesign",
+          "title": "Design Mockups"
+        },
+        {
+          "project": "Q3 Marketing Campaign",
+          "title": "Write Blog Posts"
+        }
+      ]
+    },
+    {
+      "username": "Bob",
+      "tasks": [
+        {
+          "project": "Website Redesign",
+          "title": "Develop Frontend"
+        }
+      ]
+    },
+    {
+      "username": "Charlie",
+      "tasks": [
+        {
+          "project": "Q3 Marketing Campaign",
+          "title": "Plan Social Media"
+        }
+      ]
+    }
+  ]
+}
